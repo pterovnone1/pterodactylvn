@@ -1,0 +1,229 @@
+/*
+ * ptero-js — Sample Pterodactyl theme (dark blue)
+ *
+ * Loaded by the admin panel only when PANEL_THEME=pterodactyl-sample in .env.
+ * It overrides the AdminLTE classes used by the admin pages, so it can be
+ * edited freely: change the colour tokens below to build your own theme.
+ */
+
+:root {
+    --ptero-blue: #10529f;
+    --ptero-blue-dark: #0b3b73;
+    --ptero-accent: #3b9eff;
+    --ptero-bg: #0d1520;
+    --ptero-surface: #152131;
+    --ptero-surface-2: #1c2b40;
+    --ptero-border: #2a3d57;
+    --ptero-text: #e3ebf5;
+    --ptero-muted: #8da2bd;
+}
+
+/* ---- Page & layout ---------------------------------------------------- */
+body,
+.content-wrapper,
+.right-side {
+    background: var(--ptero-bg) !important;
+    color: var(--ptero-text);
+}
+
+.content-header > h1,
+.content-header > h1 > small,
+.breadcrumb > li,
+.breadcrumb > li > a {
+    color: var(--ptero-text);
+}
+
+.breadcrumb {
+    background: var(--ptero-surface);
+}
+
+.breadcrumb > .active {
+    color: var(--ptero-muted);
+}
+
+/* ---- Header & sidebar ------------------------------------------------- */
+.skin-blue .main-header .navbar,
+.skin-blue .main-header .logo,
+.skin-blue .main-header .logo:hover {
+    background: var(--ptero-blue) !important;
+    border-color: var(--ptero-blue-dark) !important;
+}
+
+.skin-blue .main-sidebar,
+.skin-blue .left-side {
+    background: var(--ptero-surface) !important;
+}
+
+.skin-blue .sidebar-menu > li.header {
+    background: var(--ptero-surface-2);
+    color: var(--ptero-muted);
+}
+
+.skin-blue .sidebar-menu > li > a {
+    color: #c9d6e8;
+    border-left-color: transparent;
+}
+
+.skin-blue .sidebar-menu > li:hover > a,
+.skin-blue .sidebar-menu > li.active > a {
+    color: #fff;
+    background: var(--ptero-surface-2);
+    border-left-color: var(--ptero-accent);
+}
+
+.skin-blue .sidebar a {
+    color: #c9d6e8;
+}
+
+/* ---- Boxes & panels --------------------------------------------------- */
+.box,
+.info-box,
+.small-box,
+.modal-content,
+.nav-tabs-custom,
+.main-footer {
+    background: var(--ptero-surface) !important;
+    border-color: var(--ptero-border) !important;
+    color: var(--ptero-text);
+    box-shadow: none;
+}
+
+.box.box-primary,
+.box.box-success,
+.box.box-info,
+.box.box-warning,
+.box.box-danger {
+    border-top-color: var(--ptero-accent);
+}
+
+.box-header.with-border,
+.modal-header,
+.modal-footer,
+.box-footer {
+    border-color: var(--ptero-border) !important;
+}
+
+.box-title,
+.modal-title,
+.box-header > .box-title {
+    color: #fff;
+}
+
+.main-footer {
+    color: var(--ptero-muted);
+}
+
+/* ---- Tables ----------------------------------------------------------- */
+.table {
+    color: var(--ptero-text);
+}
+
+.table > thead > tr > th,
+.table > tbody > tr > th,
+.table > tbody > tr > td,
+.table > tfoot > tr > td {
+    border-color: var(--ptero-border) !important;
+}
+
+.table-hover > tbody > tr:hover,
+.table-striped > tbody > tr:nth-of-type(odd) {
+    background: var(--ptero-surface-2) !important;
+    color: var(--ptero-text);
+}
+
+.table > tbody > tr > td.text-muted,
+.text-muted {
+    color: var(--ptero-muted) !important;
+}
+
+/* ---- Forms ------------------------------------------------------------ */
+.form-control,
+.input-group-addon,
+.select2-container--default .select2-selection--single,
+.select2-container--default .select2-selection--multiple,
+.select2-container--default .select2-search--dropdown .select2-search__field {
+    background: var(--ptero-bg) !important;
+    border-color: var(--ptero-border) !important;
+    color: var(--ptero-text) !important;
+}
+
+.form-control:focus {
+    border-color: var(--ptero-accent) !important;
+    box-shadow: 0 0 0 2px rgba(59, 158, 255, 0.25);
+}
+
+.form-control[disabled],
+.form-control[readonly] {
+    background: var(--ptero-surface-2) !important;
+}
+
+label,
+.help-block {
+    color: var(--ptero-muted);
+}
+
+.select2-dropdown {
+    background: var(--ptero-surface-2) !important;
+    border-color: var(--ptero-border) !important;
+    color: var(--ptero-text);
+}
+
+/* ---- Buttons, alerts, labels ----------------------------------------- */
+.btn-primary {
+    background: var(--ptero-blue) !important;
+    border-color: var(--ptero-blue-dark) !important;
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+    background: var(--ptero-accent) !important;
+    border-color: var(--ptero-accent) !important;
+}
+
+.btn-default {
+    background: var(--ptero-surface-2) !important;
+    border-color: var(--ptero-border) !important;
+    color: var(--ptero-text) !important;
+}
+
+.btn-default:hover {
+    background: var(--ptero-border) !important;
+}
+
+.close {
+    color: var(--ptero-text);
+    text-shadow: none;
+}
+
+.alert {
+    border-width: 1px;
+}
+
+code {
+    background: var(--ptero-bg);
+    color: #9ad0ff;
+    border: 1px solid var(--ptero-border);
+}
+
+hr {
+    border-top-color: var(--ptero-border);
+}
+
+/* ---- Scrollbars & misc ------------------------------------------------ */
+.modal-backdrop.in {
+    opacity: 0.7;
+}
+
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--ptero-border);
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--ptero-bg);
+}
